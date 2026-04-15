@@ -1,4 +1,4 @@
-# MERN Practical – Authentication & Testing
+# MERN – Authentication & Testing
 
 ## Project Structure
 ```
